@@ -1,0 +1,17 @@
+# 日志文件不入库
+*.log
+
+# Python 运行产物
+__pycache__/
+*.pyc
+
+# 虚拟环境
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# 凭据文件（如有本地配置一律不入库）
+.env
